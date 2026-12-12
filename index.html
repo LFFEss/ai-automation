@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CS2 и FACEIT — шесть задач для ИИ</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#edf2fc;color:#14254a;font:18px/1.5 Arial,sans-serif}
+main{max-width:1200px;margin:auto;padding:clamp(16px,5vw,68px)}
+header{background:#203fbb;color:white;padding:clamp(22px,5vw,60px);position:relative;overflow:hidden;border-radius:18px}
+h1{font:900 clamp(36px,6.6vw,80px)/1.02 'Arial Black',Arial,sans-serif;letter-spacing:-.055em;margin:38px 0 24px}
+header p{max-width:440px;margin:0}
+svg{display:block;width:100%;margin-top:34px}
+b{color:#ffdb82}
+details{border-bottom:1px solid #aab9d6}
+summary{cursor:pointer;display:flex;align-items:center;gap:18px;padding:24px 4px;font-weight:bold;font-size:clamp(21px,3vw,32px);letter-spacing:-.035em;line-height:1.18}
+summary::-webkit-details-marker{display:none}
+summary:before{content:'';border:8px solid transparent;border-left:12px solid #203fbb;transform-origin:6px center}
+details[open] summary:before{transform:rotate(90deg)}
+summary:hover,details[open] summary{color:#203fbb}
+summary:focus-visible{outline:3px solid #203fbb}
+section{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:0 12px 30px 42px}
+section p{margin:0}
+strong{display:block;font-size:15px;color:#203fbb;margin-bottom:5px}
+footer{padding:32px 0;max-width:690px}
+@media(max-width:740px){section{grid-template-columns:1fr;gap:16px;padding-left:4px}body{font-size:17px}summary{gap:10px}}
+</style>
+<main>
+<header>
+<b>CS2 / FACEIT</b>
+<h1>Шесть задач для ИИ<br>между матчами</h1>
+<p>Выбери задачу и посмотри, что можно поручить агенту и как проверить экономию времени.</p>
+<svg viewBox="0 0 900 100" aria-hidden="true">
+<defs><pattern id="ticks" width="15" height="100" patternUnits="userSpaceOnUse"><path d="M1 80v10" stroke="#a2baff"/></pattern></defs>
+<rect width="900" height="100" fill="url(#ticks)"/>
+<path stroke="#658aff" stroke-width="42" stroke-dasharray="142 8" d="M0 47H900"/>
+<path stroke="#ffdb82" stroke-width="42" d="M0 47H367"/>
+<path stroke="#fff" stroke-width="3" d="M367 10V99"/>
+<path fill="white" d="M355 0h24v12l-12 11-12-11z"/>
+<path fill="none" stroke="#203fbb" stroke-width="6" d="M18 47h42l7-12 10 22 9-10h39M165 47h22l8-14 10 28 10-22 8 8h49"/>
+<path fill="none" stroke="white" stroke-width="6" d="M385 47h35M465 47h40l8-13 9 26 11-21 9 8h33M615 47h30l10-12 11 23 9-11h52M765 47h60l9-13 10 24 9-11h29"/>
+</svg>
+</header>
+<details open><summary>План тренировки</summary>
+<section><p><strong>Рутина</strong>Подгонять тренировки под учёбу, отдых и сон.</p><p><strong>Что делает агент</strong>По свободным часам составляет план с перерывами и переносит занятия, если расписание меняется.</p><p><strong>Что замерить</strong>Минуты на составление и правки плана за неделю.</p></section></details>
+<details><summary>Разбор демо</summary>
+<section><p><strong>Рутина</strong>Искать в заметках раунды с похожими ошибками.</p><p><strong>Что делает агент</strong>Группирует отмеченные эпизоды по типу решения и собирает список раундов для пересмотра.</p><p><strong>Что замерить</strong>Время от открытия заметок до готового списка по одному матчу.</p></section></details>
+<details><summary>Английский для команды</summary>
+<section><p><strong>Рутина</strong>Переводить игровые фразы по одной.</p><p><strong>Что делает агент</strong>Сокращает сообщения до коротких реплик на английском и делает карточки для повторения.</p><p><strong>Что замерить</strong>Время на перевод и проверку одинакового числа фраз.</p></section></details>
+<details><summary>Дневник тильта</summary>
+<section><p><strong>Рутина</strong>Перечитывать записи после матчей в поисках повторяющихся ситуаций.</p><p><strong>Что делает агент</strong>Сопоставляет заметки об эмоциях и решениях, выделяет повторы и предлагает вопрос для разбора после паузы.</p><p><strong>Что замерить</strong>Время на недельный обзор записей.</p></section></details>
+<details><summary>Сравнение серверов</summary>
+<section><p><strong>Рутина</strong>Сводить замеры пинга с разных серверов.</p><p><strong>Что делает агент</strong>Сравнивает замеры за одинаковые часы и отмечает, где задержка меньше скачет.</p><p><strong>Что замерить</strong>Время на сравнение одного набора замеров.</p></section></details>
+<details><summary>Подборка хайлайтов</summary>
+<section><p><strong>Рутина</strong>Сортировать отметки времени перед монтажом.</p><p><strong>Что делает агент</strong>Объединяет пересекающиеся отрезки и составляет список клипов с началом и концом каждого эпизода.</p><p><strong>Что замерить</strong>Время на подготовку списка клипов по одной записи.</p></section></details>
+<footer>Экономию пока не измеряли. Сравни две похожие задачи по объёму. Из времени ручной работы вычти время работы с ИИ, включая проверку и исправления.</footer>
+</main>
+</html>
